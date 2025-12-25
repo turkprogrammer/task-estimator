@@ -1,0 +1,108 @@
+[
+  {
+    "id": "6853a816a5a6448ea8fa2c713982b1a5",
+    "title": "Test task in project folder",
+    "description": "",
+    "tags": [
+      "test",
+      "go"
+    ],
+    "actual_hours": 2,
+    "created_at": "2025-12-25T19:43:12.1111998+05:00"
+  },
+  {
+    "id": "b86381e134be44bdab4d8130127dda8e",
+    "title": "Вторая тестовая задача",
+    "description": "",
+    "tags": [
+      "test",
+      "go"
+    ],
+    "actual_hours": 3,
+    "created_at": "2025-12-25T19:48:44.6487026+05:00"
+  },
+  {
+    "id": "f475106b8d724f10b1c606d4fb9671e9",
+    "title": "Добавить аутентификацию через JWT в Go-сервис",
+    "description": "",
+    "tags": [
+      "backend",
+      "Go",
+      "auth"
+    ],
+    "actual_hours": 3.2,
+    "created_at": "2025-12-25T20:54:10.9625849+05:00"
+  },
+  {
+    "id": "2f017169019b448d82c6804508afdfc8",
+    "title": "Разработка API для аутентификации пользователей",
+    "description": "",
+    "tags": [
+      "backend",
+      "Go",
+      "auth"
+    ],
+    "actual_hours": 4.5,
+    "created_at": "2025-12-25T21:10:05.0910464+05:00"
+  },
+  {
+    "id": "0d3de86364094787991ac97d98d21994",
+    "title": "Исправление бага с версткой на мобильных устройствах",
+    "description": "",
+    "tags": [
+      "frontend",
+      "CSS",
+      "bug"
+    ],
+    "actual_hours": 2,
+    "created_at": "2025-12-25T21:10:15.3850598+05:00"
+  },
+  {
+    "id": "985d38cb13294952a3f71b490c1a3327",
+    "title": "Добавление индексов для оптимизации запросов",
+    "description": "",
+    "tags": [
+      "database",
+      "PostgreSQL",
+      "optimization"
+    ],
+    "actual_hours": 1.5,
+    "created_at": "2025-12-25T21:10:17.5644445+05:00"
+  },
+  {
+    "id": "8ea1fe1e557d4bd4b02c6749a4315174",
+    "title": "Реализация OAuth2 аутентификации",
+    "description": "",
+    "tags": [
+      "backend",
+      "Go",
+      "auth"
+    ],
+    "actual_hours": 5,
+    "created_at": "2025-12-25T21:10:19.8619878+05:00"
+  },
+  {
+    "id": "fb02331723514190b3a974ae3af6eef6",
+    "title": "Исправление адаптивной верстки",
+    "description": "",
+    "tags": [
+      "frontend",
+      "CSS",
+      "layout"
+    ],
+    "actual_hours": 2.5,
+    "created_at": "2025-12-25T21:10:22.1602165+05:00"
+  },
+  {
+    "id": "9c97d6e726564de0b0d29508e05a6e72",
+    "title": "Миграция базы данных на новую версию",
+    "description": "",
+    "tags": [
+      "database",
+      "PostgreSQL",
+      "migration"
+    ],
+    "actual_hours": 3,
+    "created_at": "2025-12-25T21:10:24.3572822+05:00"
+  }
+]
